@@ -1,0 +1,38 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project name="NothingnessN/android_device_samsung_on7xelte"
+           path="device/samsung/on7xelte"
+           remote="github" revision="refs/heads/halium-9.0-on7xelte" />
+  <project name="NothingnessN/android_kernel_samsung_exynos7870-halium"
+           path="kernel/samsung/exynos7870"
+           remote="github" revision="refs/heads/halium-9.0-on7xelte" />
+  <project name="Exynos7870/android_device_samsung_exynos7870-common"
+           path="device/samsung/exynos7870-common"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/proprietary_vendor_samsung_on7xelte"
+           path="vendor/samsung/on7xelte"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="halium-exynos/android_vendor_samsung_exynos7870-common"
+           path="vendor/samsung/exynos7870-common"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/android_hardware_samsung"
+           path="hardware/samsung"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/android_hardware_samsung_slsi-cm_exynos"
+           path="hardware/samsung_slsi-cm/exynos"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/android_hardware_samsung_slsi-cm_exynos5"
+           path="hardware/samsung_slsi-cm/exynos5"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/android_hardware_samsung_slsi-cm_exynos7870"
+           path="hardware/samsung_slsi-cm/exynos7870"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="Exynos7870/android_hardware_samsung_slsi-cm_openmax"
+           path="hardware/samsung_slsi-cm/openmax"
+           remote="github" revision="refs/heads/lineage-16.0" />
+  <project name="LineageOS/android_packages_resources_devicesettings"
+           path="packages/resources/devicesettings"
+           remote="github" revision="refs/heads/lineage-16.0" />
+</manifest>
+
